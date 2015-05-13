@@ -1,12 +1,8 @@
 ## Testing #
 
-Tests are written using the [`lettuce`](http://lettuce.it/) BDD testing framework.
+Tests are written using the [`behave`](http://pythonhosted.org/behave/) BDD testing framework.
 
-Run `lettuce` in the project root to run tests.
+Edit `behave.ini` and set the `use_kaltura_id` variable to the integer ID
+ of a valid Kaltura configuration.
 
-**Note: Test currently require 2 valid Kaltura definitions (they can be the same)
- for Kaltura ids 1 and 2. Make sure adding arbitrary media to these is not undesirable.**
-
-Tests will be refactored to be more flexible regarding Kaltura definitions.
-Switching to use the [`behave`](http://pythonhosted.org/behave/) framework instead
- is being considered.
+Run `behave` in the project root to run tests.
